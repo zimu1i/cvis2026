@@ -19,6 +19,7 @@ toc: false
     <div class="keynote-details">
       <div class="speaker-name">Xue Bin (Jason) Peng</div>
       <p style="color: #667eea; font-weight: 600; margin-top: 0;">Assistant Professor, Simon Fraser University / Research Scientist, NVIDIA</p>
+      <p style="color: #888; margin-top: -0.5rem;"><strong>Dec 9, 1:00 - 2:00 PM</strong></p>
       <div class="keynote-meta">
         <span class="keynote-link"><a href="https://xbpeng.github.io/" target="_blank" rel="noopener noreferrer">https://xbpeng.github.io/</a></span>
       </div>
@@ -42,6 +43,7 @@ toc: false
     <div class="keynote-details">
       <div class="speaker-name">Huazhu Fu</div>
       <p style="color: #667eea; font-weight: 600; margin-top: 0;">Principal Scientist, Institute of Advanced Intelligence and Computing (IAIC), A*STAR, Singapore</p>
+      <p style="color: #888; margin-top: -0.5rem;"><strong>Dec 9, 9:00 - 10:00 AM</strong></p>
       <div class="keynote-meta">
         <span class="keynote-link"><a href="https://hzfu.github.io/" target="_blank" rel="noopener noreferrer">https://hzfu.github.io/</a></span>
       </div>
@@ -65,6 +67,7 @@ toc: false
     <div class="keynote-details">
       <div class="speaker-name">Chenliang Xu</div>
       <p style="color: #667eea; font-weight: 600; margin-top: 0;">Associate Professor, University of Rochester / Affiliated Faculty, Goergen Institute for Data Science and AI</p>
+      <p style="color: #888; margin-top: -0.5rem;"><strong>Dec 9, 10:00 - 11:00 AM</strong></p>
       <div class="keynote-meta">
         <span class="keynote-link"><a href="https://cliangxu.github.io/" target="_blank" rel="noopener noreferrer">https://cliangxu.github.io/</a></span>
       </div>
@@ -88,16 +91,17 @@ toc: false
     <div class="keynote-details">
       <div class="speaker-name">Yue Jiang</div>
       <p style="color: #667eea; font-weight: 600; margin-top: 0;">Assistant Professor, University of Utah / Lead, Lab for UI and Attention (LUNA)</p>
+      <p style="color: #888; margin-top: -0.5rem;"><strong>Dec 10, 1:00 - 2:00 PM</strong></p>
       <div class="keynote-meta">
         <span class="keynote-link"><a href="https://yuejiang-nj.github.io/" target="_blank" rel="noopener noreferrer">https://yuejiang-nj.github.io/</a></span>
       </div>
       <div class="keynote-bio">
         <h4>Biography</h4>
-        <p>Yue Jiang is an Assistant Professor at the Kahlert School of Computing, University of Utah, where she leads the Lab for UI and Attention (LUNA). Her research unifies computational understanding of digital interfaces with predictive models of human attention and behavior, building adaptive, accessible, and intelligent systems. She received her Ph.D. from Aalto University and the Finnish Center for Artificial Intelligence (FCAI), supervised by Professor Antti Oulasvirta and Professor Vikas Garg, and was a visiting Ph.D. student at Carnegie Mellon University. She has interned at Apple AIML Lab and Adobe Research. She is a recipient of the Meta PhD Fellowship, the NVIDIA Academic Grant Program Award, the Google Europe Students Scholarship, and the Nokia Scholarship. She was selected as a Heidelberg Laureate Forum Young Researcher and a UCSD Data Science Rising Star. Her dissertation was awarded the Aalto Best Dissertation Award. She has served as Accessibility Chair for CHI, Workshop and Tutorial Chair for IUI, and will serve as Associate Chair for CHI 2027 and Doctoral Symposium Chair for VL/HCC 2027.</p>
+        <p>Yue Jiang is an Assistant Professor at the Kahlert School of Computing, University of Utah. Her work focuses on simulating human behaviors especially gaze movement and generating adaptive, accessible UIs. She received her Ph.D. from Aalto University, Finland, MS from the University of Maryland, College Park, USA, and BS from the University of Toronto, Canada. She initiated and served as the lead organizer of five Computational UI workshops at CHI (2022-2026). She was the Accessibility Chair for CHI 2023 and CHI 2024, Publicity Chair for VL/HCC 2026, Workshop Chair for IUI 2027, Doctoral Consortium Chair for VL/HCC 2027. Her contributions have previously been recognized with the NVIDIA Academic Grant Award, Meta Research PhD Fellowship, the Google Europe Scholarship, and the Nokia Scholarship. She was also selected as a Heidelberg Laureate Forum Young Researcher and a UCSD Data Science Rising Star. Previously, Yue has worked or interned at Intel, Adobe Research, Apple, the Max Planck Institute, and Carnegie Mellon University.</p>
       </div>
       <div class="keynote-abstract">
-        <h4>Abstract</h4>
-        <p><em>To be announced.</em></p>
+        <h4>Abstract: Attention is All UI Needs</h4>
+        <p>People can complete a task and still miss the information that would have changed their decision. As AI makes it easier to generate many interfaces for the same task, how can we tell which designs will help people notice what matters, weigh their options, and act on their own priorities? In this talk, I will begin with how people express those priorities through the way they organize information, and how a generated interface can preserve them from one view to the next. But people don't always tell an interface what they need. Their search for information offers another way to study attention as it unfolds. Drawing on datasets of visual search and dashboard use, I will show how we can model a reader's search for an answer in a chart, from deciding where to look first to judging when they've seen enough. Attention also extends beyond gaze. Studies of how blind and low-vision people navigate the web reveal how a page's structure shapes what someone can discover and which choices they can pursue. I will explore how we can translate interfaces across modalities while preserving that freedom to explore and decide. I will close with a broader vision for how models of human attention could shape design, from using simulated behavior to improve AI-generated interfaces before deployment to adapting how information is presented as people's perceptual needs change.</p>
       </div>
     </div>
   </div>
