@@ -5,6 +5,21 @@ platinum:
     title: Mecka
     url: https://www.mecka.ai/
 
-gold: []
+gold:
+  - name: Miovision
+    image_path: assets/images/sponsors/miovision.jpeg
+    alt: Miovision
+    title: Miovision
+    url: https://miovision.com/
+  - name: Grad Studies Endowment Fund
+    image_path: assets/images/sponsors/gsef.png
+    alt: Grad Studies Endowment Fund
+    title: Grad Studies Endowment Fund - University of Waterloo
+    url: https://uwaterloo.ca/graduate-studies-endowment-fund/
 
-silver: []
+silver:
+  - name: KisoJi Biotechnology
+    image_path: assets/images/sponsors/kisoji.svg
+    alt: KisoJi Biotechnology
+    title: KisoJi Biotechnology
+    url: https://www.kisojibiotech.com/
