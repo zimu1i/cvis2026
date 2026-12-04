@@ -1850,3 +1850,28 @@ img[src] {
     box-shadow: none !important;
   }
 }
+
+/* ==================== */
+/* Schedule Table Styles */
+/* ==================== */
+.schedule-table {
+  font-size: 0.95rem;
+}
+
+.schedule-table th {
+  background: #f8f9ff;
+  font-weight: 700;
+  color: #333;
+}
+
+.schedule-table td {
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .schedule-table th,
+  .schedule-table td {
+    padding: 0.5rem !important;
+    font-size: 0.85rem;
+  }
+}
