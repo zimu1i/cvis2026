@@ -26,7 +26,7 @@ toc_icon: "map"
     <div class="highlight-box" style="border-left-color: #f5576c;">
       <h4 style="margin-top: 0; color: #f5576c; font-size: 1.3rem;">📋 Poster Presentations</h4>
       <p style="margin-bottom: 0;"><strong>Location:</strong> PSE Ideas Clinic <br>
-      <strong>Format:</strong> A0 size (84.1 cm × 118.9 cm) · Dec 9th 2-4:30 PM</p>
+      <strong>Format:</strong> Dec 9th 2-4:30 PM</p>
     </div>
   </div>
   
