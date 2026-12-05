@@ -126,7 +126,7 @@ toc_icon: "map"
 ### Day 2 &mdash; Thursday, December 10
 
 <p style="margin-bottom: 0.5rem;"><strong>Location:</strong> PSE (E7)-3343 (Online / In-Person Hybrid)</p>
-<p style="margin-bottom: 1rem;"><strong>Zoom:</strong> <a href="https://uwaterloo.zoom.us/j/91388057646?pwd=9BXXdtN7Pa5OBxbb9Nvy31JoWTuc3u.1" target="_blank" rel="noopener noreferrer">Join Online</a></p>
+<p style="margin-bottom: 1rem;"><strong>Zoom:</strong> <a href="https://uwaterloo.zoom.us/j/98424039863?pwd=JKRr3W7ivD57aia5cQfjB8Hc5xI36x.1" target="_blank" rel="noopener noreferrer">Join Online</a></p>
 
 <table class="schedule-table" style="width: 100%; border-collapse: collapse; margin-bottom: 2rem;">
   <thead>
@@ -161,7 +161,7 @@ toc_icon: "map"
       <td style="padding: 0.75rem; vertical-align: top;">Oral Presentations</td>
       <td style="padding: 0.75rem;">
         <em>Spatial-Temporal Player Re-Identification in Ice Hockey with Game-Specific Fine-Tuning</em> by <strong>Kevin Li</strong>; Maria Koshkina; Saed Moradi; John S. Zelek; David A. Clausi.<br><br>
-        <em>Estimating Spectra Observed through an RGB Camera</em> by <strong>Marie De Mey</strong>; Nicholas Pellegrino; Stewart McLachlin.<br><br>
+        <em>Looks Right, Measures Wrong? A Controlled Study of False Acceptance of Dimensionally Incorrect CAD Parts by Small Vision-Language Models</em> by <strong>Enamul Haque</strong>; Karthik Manoharan.<br><br>
         <em>Retrieving Similar Plays at Decision Moments: A Set-Based Matching Approach and Benchmark</em> by <strong>Jitao Hu</strong>; David A. Clausi; Yuhao Chen.
       </td>
     </tr>
@@ -188,7 +188,7 @@ toc_icon: "map"
       <td style="padding: 0.75rem; vertical-align: top;">14:00 - 15:00</td>
       <td style="padding: 0.75rem; vertical-align: top;">Oral Presentations</td>
       <td style="padding: 0.75rem;">
-        <em>Looks Right, Measures Wrong? A Controlled Study of False Acceptance of Dimensionally Incorrect CAD Parts by Small Vision-Language Models</em> by <strong>Enamul Haque</strong>; Karthik Manoharan.<br><br>
+        <em>How Much of RetailAction Do Its Pose Tracks Solve? Metadata Baselines and Metric Checks</em> by <strong>Hyunjun Yi</strong>; Ryan David; Daniel Fu.<br><br>
         <em>Estimating Spectra Observed through an RGB Camera</em> by <strong>Marie De Mey</strong>; Nicholas Pellegrino; Stewart McLachlin.<br><br>
         <em>Diversity Maxxing: Jacobian-Guided Diversity for Distilled Diffusion Transformers</em> by <strong>E. Zhixuan Zeng</strong>; Fernando Jose Pena Cantu; Yuhao Chen.
       </td>
