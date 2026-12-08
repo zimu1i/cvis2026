@@ -98,13 +98,8 @@ toc_icon: "map"
       <td style="padding: 0.75rem; vertical-align: top;">Oral Presentations</td>
       <td style="padding: 0.75rem;"><em>Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models</em> by <strong>Yukun Shi</strong>; Minglun Gong.</td>
     </tr>
-    <tr style="border-bottom: 1px solid #eee; background: #fff8f0;">
-      <td style="padding: 0.75rem; vertical-align: top;">12:00 - 12:05</td>
-      <td style="padding: 0.75rem; vertical-align: top;">Industry Lightning Talk</td>
-      <td style="padding: 0.75rem;"><strong><em>Spur</em></strong></td>
-    </tr>
     <tr style="border-bottom: 1px solid #eee;">
-      <td style="padding: 0.75rem; vertical-align: top;">12:05 - 13:00</td>
+      <td style="padding: 0.75rem; vertical-align: top;">12:00 - 13:00</td>
       <td style="padding: 0.75rem; vertical-align: top;">Lunch</td>
       <td style="padding: 0.75rem;"></td>
     </tr>
