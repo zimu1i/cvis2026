@@ -41,7 +41,7 @@ toc_icon: "map"
 
 <div class="intro-section" style="text-align: center;">
   <p style="margin-bottom: 0.5rem;">Download or view the complete conference program below.</p>
-  <p style="color: #888; font-style: italic; margin-bottom: 1.5rem;">Note: The program may have minor changes. Please check this page for the latest version.</p>
+  <p style="margin-bottom: 1.5rem;"></p>
   <p>
     <a href="{{ site.baseurl }}/assets/CVIS_2026_Program.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Download Program (PDF)</a>
   </p>
@@ -133,12 +133,12 @@ toc_icon: "map"
   </thead>
   <tbody>
     <tr style="border-bottom: 1px solid #eee;">
-      <td style="padding: 0.75rem; vertical-align: top;">08:30 - 08:45</td>
-      <td style="padding: 0.75rem; vertical-align: top;">Registration &amp; Coffee</td>
+      <td style="padding: 0.75rem; vertical-align: top;">08:30 - 08:50</td>
+      <td style="padding: 0.75rem; vertical-align: top;">Registration</td>
       <td style="padding: 0.75rem;"></td>
     </tr>
     <tr style="border-bottom: 1px solid #eee;">
-      <td style="padding: 0.75rem; vertical-align: top;">08:45 - 09:00</td>
+      <td style="padding: 0.75rem; vertical-align: top;">08:50 - 09:00</td>
       <td style="padding: 0.75rem; vertical-align: top;">Opening Remarks &amp; Welcome</td>
       <td style="padding: 0.75rem;"><strong>Zhibo Wang</strong>, CVIS 2026 Chair.</td>
     </tr>
@@ -180,16 +180,15 @@ toc_icon: "map"
       <td style="padding: 0.75rem;"><em>Attention is All UI Needs.</em> <strong>Prof. Yue Jiang</strong>, Assistant Professor, University of Utah, and Lead, Lab for UI and Attention (LUNA).</td>
     </tr>
     <tr style="border-bottom: 1px solid #eee;">
-      <td style="padding: 0.75rem; vertical-align: top;">14:00 - 15:00</td>
+      <td style="padding: 0.75rem; vertical-align: top;">14:00 - 14:40</td>
       <td style="padding: 0.75rem; vertical-align: top;">Oral Presentations</td>
       <td style="padding: 0.75rem;">
-        <em>How Much of RetailAction Do Its Pose Tracks Solve? Metadata Baselines and Metric Checks</em> by <strong>Hyunjun Yi</strong>; Ryan David; Daniel Fu.<br><br>
-        <em>Estimating Spectra Observed through an RGB Camera</em> by <strong>Marie De Mey</strong>; Nicholas Pellegrino; Stewart McLachlin.<br><br>
-        <em>Diversity Maxxing: Jacobian-Guided Diversity for Distilled Diffusion Transformers</em> by <strong>E. Zhixuan Zeng</strong>; Fernando Jose Pena Cantu; Yuhao Chen.
+        <em>Diversity Maxxing: Jacobian-Guided Diversity for Distilled Diffusion Transformers</em> by <strong>E. Zhixuan Zeng</strong>; Fernando Jose Pena Cantu; Yuhao Chen.<br><br>
+        <em>Estimating Spectra Observed through an RGB Camera</em> by <strong>Marie De Mey</strong>; Nicholas Pellegrino; Stewart McLachlin.
       </td>
     </tr>
     <tr style="border-bottom: 1px solid #eee;">
-      <td style="padding: 0.75rem; vertical-align: top;">15:00 - 15:30</td>
+      <td style="padding: 0.75rem; vertical-align: top;">14:40 - 15:00</td>
       <td style="padding: 0.75rem; vertical-align: top;">Awards Ceremony &amp; Closing Remarks</td>
       <td style="padding: 0.75rem;"></td>
     </tr>
