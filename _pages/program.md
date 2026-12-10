@@ -19,7 +19,7 @@ toc_icon: "map"
   <div style="display: grid; gap: 2rem; margin-top: 2rem;">
     <div class="highlight-box" style="border-left-color: #667eea;">
       <h4 style="margin-top: 0; color: #667eea; font-size: 1.3rem;">🎤 Keynotes & Oral Presentations</h4>
-      <p style="margin-bottom: 0;"><strong>Location:</strong> PSE Room 3343 <br>
+      <p style="margin-bottom: 0;"><strong>Location:</strong> PSE Room 3343 (Dec 9) / PSE Room 4433 (Dec 10) <br>
       <strong>Dates:</strong> Dec 9th - 10th, 2026 </p>
     </div>
     
@@ -120,7 +120,7 @@ toc_icon: "map"
 
 ### Day 2 &mdash; Thursday, December 10
 
-<p style="margin-bottom: 0.5rem;"><strong>Location:</strong> PSE (E7)-3343 (Online / In-Person Hybrid)</p>
+<p style="margin-bottom: 0.5rem;"><strong>Location:</strong> PSE (E7)-4433 (Online / In-Person Hybrid)</p>
 <p style="margin-bottom: 1rem;"><strong>Zoom:</strong> <a href="https://uwaterloo.zoom.us/j/98424039863?pwd=JKRr3W7ivD57aia5cQfjB8Hc5xI36x.1" target="_blank" rel="noopener noreferrer">Join Online</a></p>
 
 <table class="schedule-table" style="width: 100%; border-collapse: collapse; margin-bottom: 2rem;">
