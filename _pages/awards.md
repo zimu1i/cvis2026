@@ -34,3 +34,23 @@ Cash Prize: $100 for each Best Paper Award
   <div class="award-title">Where and Why Monocular SLAM Breaks on Long Nadir Drone Flights</div>
   <div class="award-authors">Adam Srebrnjak Yang</div>
 </div>
+
+<h2 class="section-title">Honorable Mentions</h2>
+
+<div class="honorable-card">
+  <div class="award-category">Visual Understanding & Analysis - Honorable Mention</div>
+  <div class="award-title">Year-to-Year Consistency of Sea Ice Seasons from Weekly Ice Charts with Time-Weighted Dynamic Time Warping</div>
+  <div class="award-authors">Hudson Sun, David A. Clausi</div>
+</div>
+
+<div class="honorable-card">
+  <div class="award-category">Generative Models & 3D Vision - Honorable Mention</div>
+  <div class="award-title">Where the Data End: Transferring a Discriminator's Knowledge of Negatives to Flow Matching</div>
+  <div class="award-authors">Fernando Jose Pena Cantu, Yuhao Chen, Alexander Wong</div>
+</div>
+
+<div class="honorable-card">
+  <div class="award-category">Robotics & Autonomous Systems - Honorable Mention</div>
+  <div class="award-title">Open Boundaries Matter: Evaluating and Training Closed-Loop Traffic Simulators at Intersections Where Road Users Come and Go</div>
+  <div class="award-authors">Kseniia Buzko, Kshitij Goyal, Jason Deglint, Tyler Ronald William Abbott, Yuhao Chen, John S. Zelek</div>
+</div>
