@@ -44,6 +44,7 @@ toc_icon: "map"
   <p style="margin-bottom: 1.5rem;"></p>
   <p>
     <a href="{{ site.baseurl }}/assets/CVIS_2026_Program.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Download Program (PDF)</a>
+    <a href="https://www.youtube.com/playlist?list=PLNCUjhVpAkFc" target="_blank" rel="noopener noreferrer" class="btn btn--danger" style="background: #ff0000; border-color: #ff0000;">Watch on YouTube</a>
   </p>
 </div>
 
@@ -76,12 +77,12 @@ toc_icon: "map"
     <tr style="border-bottom: 1px solid #eee; background: #f8f9ff;">
       <td style="padding: 0.75rem; vertical-align: top;">09:00 - 10:00</td>
       <td style="padding: 0.75rem; vertical-align: top;"><strong>Keynote</strong></td>
-      <td style="padding: 0.75rem;"><em>Towards Trustworthy Medical Intelligence: Addressing Reliability and Explainability in Medical AI.</em> <strong>Prof. Huazhu Fu</strong>, Principal Scientist, Institute of Advanced Intelligence and Computing (IAIC), A*STAR, Singapore.</td>
+      <td style="padding: 0.75rem;"><em>Towards Trustworthy Medical Intelligence: Addressing Reliability and Explainability in Medical AI.</em> <strong>Prof. Huazhu Fu</strong>, Principal Scientist, Institute of Advanced Intelligence and Computing (IAIC), A*STAR, Singapore. <a href="https://www.youtube.com/watch?v=PB3Y5B8-RcU" target="_blank" rel="noopener noreferrer" style="color: #ff0000; font-weight: 600;">[Video]</a></td>
     </tr>
     <tr style="border-bottom: 1px solid #eee; background: #f8f9ff;">
       <td style="padding: 0.75rem; vertical-align: top;">10:00 - 11:00</td>
       <td style="padding: 0.75rem; vertical-align: top;"><strong>Keynote</strong></td>
-      <td style="padding: 0.75rem;"><em>Multi-level Alignment in Audio-Visual Generation and Learning.</em> <strong>Prof. Chenliang Xu</strong>, Associate Professor, University of Rochester, and Affiliated Faculty, Goergen Institute for Data Science and AI.</td>
+      <td style="padding: 0.75rem;"><em>Multi-level Alignment in Audio-Visual Generation and Learning.</em> <strong>Prof. Chenliang Xu</strong>, Associate Professor, University of Rochester, and Affiliated Faculty, Goergen Institute for Data Science and AI. <a href="https://www.youtube.com/watch?v=bdsqmKrDW-8" target="_blank" rel="noopener noreferrer" style="color: #ff0000; font-weight: 600;">[Video]</a></td>
     </tr>
     <tr style="border-bottom: 1px solid #eee;">
       <td style="padding: 0.75rem; vertical-align: top;">11:00 - 11:20</td>
@@ -106,7 +107,7 @@ toc_icon: "map"
     <tr style="border-bottom: 1px solid #eee; background: #f8f9ff;">
       <td style="padding: 0.75rem; vertical-align: top;">13:00 - 14:00</td>
       <td style="padding: 0.75rem; vertical-align: top;"><strong>Keynote</strong></td>
-      <td style="padding: 0.75rem;"><em>Behavioural Priors for Human-Like Humanoid Control.</em> <strong>Prof. Xue Bin (Jason) Peng</strong>, Assistant Professor, Simon Fraser University, and Research Scientist, NVIDIA.</td>
+      <td style="padding: 0.75rem;"><em>Behavioural Priors for Human-Like Humanoid Control.</em> <strong>Prof. Xue Bin (Jason) Peng</strong>, Assistant Professor, Simon Fraser University, and Research Scientist, NVIDIA. <a href="https://www.youtube.com/watch?v=Lt9Dqd6XwAQ" target="_blank" rel="noopener noreferrer" style="color: #ff0000; font-weight: 600;">[Video]</a></td>
     </tr>
     <tr style="border-bottom: 1px solid #eee; background: #f0fff4;">
       <td style="padding: 0.75rem; vertical-align: top;">14:00 - 16:30</td>
@@ -177,7 +178,7 @@ toc_icon: "map"
     <tr style="border-bottom: 1px solid #eee; background: #f8f9ff;">
       <td style="padding: 0.75rem; vertical-align: top;">13:00 - 14:00</td>
       <td style="padding: 0.75rem; vertical-align: top;"><strong>Keynote</strong></td>
-      <td style="padding: 0.75rem;"><em>Attention is All UI Needs.</em> <strong>Prof. Yue Jiang</strong>, Assistant Professor, University of Utah, and Lead, Lab for UI and Attention (LUNA).</td>
+      <td style="padding: 0.75rem;"><em>Attention is All UI Needs.</em> <strong>Prof. Yue Jiang</strong>, Assistant Professor, University of Utah, and Lead, Lab for UI and Attention (LUNA). <a href="https://www.youtube.com/watch?v=6JeLBBVcU7c" target="_blank" rel="noopener noreferrer" style="color: #ff0000; font-weight: 600;">[Video]</a></td>
     </tr>
     <tr style="border-bottom: 1px solid #eee;">
       <td style="padding: 0.75rem; vertical-align: top;">14:00 - 14:40</td>
