@@ -16,6 +16,11 @@ gold:
     alt: Grad Studies Endowment Fund
     title: Grad Studies Endowment Fund - University of Waterloo
     url: https://uwaterloo.ca/graduate-studies-endowment-fund/
+  - name: Stathletes
+    image_path: assets/images/sponsors/stathletes.webp
+    alt: Stathletes
+    title: Stathletes
+    url: https://stathletes.com/
 
 silver:
   - name: KisoJi Biotechnology
@@ -23,3 +28,13 @@ silver:
     alt: KisoJi Biotechnology
     title: KisoJi Biotechnology
     url: https://www.kisojibiotech.com/
+  - name: Papiers
+    image_path: assets/images/sponsors/papiers.png
+    alt: Papiers
+    title: Papiers
+    url:
+  - name: "Ming's Optical"
+    image_path: assets/images/sponsors/mings.jpg
+    alt: "Ming's Optical"
+    title: "Ming's Optical"
+    url: https://www.mingsoptical.com/
